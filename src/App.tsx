@@ -48,7 +48,7 @@ function App() {
              <div className="flex flex-col items-center text-center mt-12">
   {/* Profile Photo */}
   <img
-    src="/photo_SM.jpg"
+    src="{`${import.meta.env.BASE_URL}photo_SM.jpg`}"
     alt="Sumithra Maran"
     className="w-48 h-48 rounded-full object-cover border-4 border-500 mb-4"
   />
@@ -266,7 +266,7 @@ function App() {
                 type: "Keynote Speaker",
                 audience: "300+ attendees",
 videoUrl: "https://www.youtube.com/watch?v=6I6WINsD2Oo",
-                thumbnail: "/SpeakingEngagement2.png", 
+                thumbnail: "${import.meta.env.BASE_URL}SpeakingEngagement2.png",
                  showVideo: true,
                   showHover: true
                 
@@ -279,7 +279,7 @@ videoUrl: "https://www.youtube.com/watch?v=6I6WINsD2Oo",
                 type: "Guest Speaker",
                 audience: "100+ attendees",
                 videoUrl: "https://www.youtube.com/watch?v=ni5raq9r078",
-                thumbnail: "/SpeakingEngagement1.png", 
+                thumbnail: "${import.meta.env.BASE_URL}/SpeakingEngagement1.png", 
                  showVideo: true,
                   showHover: true 
               },
@@ -291,7 +291,7 @@ videoUrl: "https://www.youtube.com/watch?v=6I6WINsD2Oo",
                 type: "Podcast Guest",
                 audience: "100+ listeners",
                 videoUrl: "https://www.youtube.com/watch?v=azPCN9kGsb0&t=248s",
-                thumbnail: "/Podcast2.png" ,
+                thumbnail: "${import.meta.env.BASE_URL}/Podcast2.png" ,
                  showVideo: true,
                  showHover: true
               },
@@ -303,7 +303,7 @@ videoUrl: "https://www.youtube.com/watch?v=6I6WINsD2Oo",
                 type: "Podcast Guest",
                 audience: "500+ listeners",
                 videoUrl: "https://www.youtube.com/watch?v=azPCN9kGsb0&t=248s",
-                thumbnail: "/Podcast1.png",
+                thumbnail: "${import.meta.env.BASE_URL}/Podcast1.png",
                  showVideo: true,
                  showHover: true
               },
@@ -315,7 +315,7 @@ videoUrl: "https://www.youtube.com/watch?v=6I6WINsD2Oo",
                 type: "Hackathon Judge",
                 audience: "200+ Participants",
 
-                thumbnail: "/HackathonJudge.png",
+                thumbnail: "${import.meta.env.BASE_URL}/HackathonJudge.png",
                 showVideo: false,
                 showHover: false
               },
